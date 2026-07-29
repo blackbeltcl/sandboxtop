@@ -1,5 +1,4 @@
-# sandboxtop Ultimate
-
+# Sandboxtop
 Monitor interactivo de CPU, memoria, procesos, tráfico y conexiones para
 cuentas Linux restringidas, hosting compartido, CageFS y sandboxes de
 DirectAdmin.
