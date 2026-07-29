@@ -174,9 +174,6 @@ dependiendo del firewall y la red del hosting.
 - Los argumentos de procesos y la dirección IP de la sesión SSH pueden contener
   información sensible; no publique capturas o JSON sin revisarlos.
 
-Los problemas de seguridad deben seguir las instrucciones de
-[SECURITY.md](SECURITY.md).
-
 ## Licencia
 
 Distribuido bajo la [licencia MIT](LICENSE).
